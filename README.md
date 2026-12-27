@@ -1,1 +1,2 @@
 # tarangpay
+ok
